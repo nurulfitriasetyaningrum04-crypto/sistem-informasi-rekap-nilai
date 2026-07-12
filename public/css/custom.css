@@ -1,0 +1,15 @@
+.brand-link {
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+}
+
+.brand-image {
+    max-height: 55px !important;
+    width: auto !important;
+    margin-left: 0 !important;
+}
+
+.brand-text {
+    display: none !important;
+}
